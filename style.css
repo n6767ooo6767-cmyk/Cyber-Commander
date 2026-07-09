@@ -1,11 +1,6 @@
-#finder-container {
-    background: #000;
-    color: #00ff00;
-    font-family: 'Courier New', monospace;
-    padding: 15px;
-    border: 2px solid #00ff00;
-    width: 300px;
-    margin: 20px auto;
-}
-.file-item { cursor: pointer; padding: 5px; border-bottom: 1px solid #333; }
-.file-item:hover { background: #111; }
+body { background: #0a0a0a; color: #00ff41; font-family: 'Courier New', monospace; }
+#vault-container { width: 80%; margin: 20px auto; border: 1px solid #00ff41; padding: 20px; }
+.file-item { cursor: pointer; padding: 5px; border-bottom: 1px solid #00ff41; margin: 5px 0; }
+.file-item:hover { background: #00ff41; color: #000; }
+textarea { width: 100%; height: 200px; background: #000; color: #00ff41; border: 1px solid #00ff41; }
+button { background: #00ff41; color: #000; border: none; padding: 10px; cursor: pointer; }
